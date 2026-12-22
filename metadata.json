@@ -1,0 +1,6 @@
+{
+  "name": "TokenZip — Texto a Código",
+  "description": "Convierte instrucciones, prompts y textos en formato compacto tipo código conservando todo el significado y reduciendo tokens con Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
